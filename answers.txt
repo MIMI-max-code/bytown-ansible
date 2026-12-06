@@ -1,0 +1,3 @@
+Q1: Idempotent is a feature of Ansible where when a server is in the same state it has been, Ansible will not report a change. This was shown in part 3 of the lab in the playbook where in first run there was multiple changes but in second run there was no change because nothing actually changed.
+Q2: Because the servers did not have Python yet, in order to install Python to servers we use the raw module not the apt one to install it one time.
+Q3: A handler runs when the notify key is run, the only time it runs is when there is a change to the task the notify is in, in this case, the notify is placed inside the homepage task
